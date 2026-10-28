@@ -1,0 +1,32 @@
+Defaulting to user installation because normal site-packages is not writeable
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Collecting onnx<2.0.0,>=1.12.0
+  Using cached https://mirrors.aliyun.com/pypi/packages/f4/d5/2f0fd67282eb297769097c1c5daf974498d4a828bafb81da19fc9045d6a0/onnx-1.23.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (8.9 MB)
+Collecting onnxruntime
+  Downloading https://mirrors.aliyun.com/pypi/packages/fb/56/179bf90679984c85b417664c26aae4f427cba7514bd2d65c43b181b7b08b/onnxruntime-1.23.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (17.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.4/17.4 MB 81.7 kB/s eta 0:00:00
+Collecting onnxslim
+  Downloading https://mirrors.aliyun.com/pypi/packages/a7/76/a3caa0489cc7722fe9d14cd2f58790c95bbc0fb21b9f226e3bedbaf42a6c/onnxslim-0.1.97-py3-none-any.whl (244 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 244.5/244.5 KB 89.3 kB/s eta 0:00:00
+Requirement already satisfied: typing_extensions>=4.7.1 in /home/ka2e/.local/lib/python3.10/site-packages (from onnx<2.0.0,>=1.12.0) (4.16.0)
+Requirement already satisfied: numpy>=1.23.2 in /home/ka2e/.local/lib/python3.10/site-packages (from onnx<2.0.0,>=1.12.0) (2.2.6)
+Collecting protobuf>=6.31.1
+  Downloading https://mirrors.aliyun.com/pypi/packages/db/f3/3996583dd2906297a637af12114deddf7658af6e683fedb83be061983fb5/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.2/343.2 KB 87.1 kB/s eta 0:00:00
+Collecting ml_dtypes>=0.5.4
+  Downloading https://mirrors.aliyun.com/pypi/packages/e9/15/844f5402145ce73bec8eb3afeb9f41d2bf99e0c8617c93f9e9886f26b419/ml_dtypes-0.6.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (412 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 412.0/412.0 KB 94.7 kB/s eta 0:00:00
+Requirement already satisfied: packaging in /usr/lib/python3/dist-packages (from onnxruntime) (21.3)
+Collecting flatbuffers
+  Downloading https://mirrors.aliyun.com/pypi/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting coloredlogs
+  Downloading https://mirrors.aliyun.com/pypi/packages/a7/06/3d6badcf13db419e25b07041d9c7b4a2c331d3f4e7134445ec5df57714cd/coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.0/46.0 KB 173.1 kB/s eta 0:00:00
+Requirement already satisfied: sympy in /home/ka2e/.local/lib/python3.10/site-packages (from onnxruntime) (1.14.0)
+Requirement already satisfied: colorama in /usr/lib/python3/dist-packages (from onnxslim) (0.4.4)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/ka2e/.local/lib/python3.10/site-packages (from sympy->onnxruntime) (1.3.0)
+Collecting humanfriendly>=9.1
+  Downloading https://mirrors.aliyun.com/pypi/packages/f0/0f/310fb31e39e2d734ccaa2c0fb981ee41f7bd5056ce9bc29b2248bd569169/humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 86.8/86.8 KB 126.1 kB/s eta 0:00:00
+Installing collected packages: flatbuffers, protobuf, ml_dtypes, humanfriendly, onnx, coloredlogs, onnxslim, onnxruntime
+Successfully installed coloredlogs-15.0.1 flatbuffers-25.12.19 humanfriendly-10.0 ml_dtypes-0.6.0 onnx-1.23.2 onnxruntime-1.23.2 onnxslim-0.1.97 protobuf-7.36.2
