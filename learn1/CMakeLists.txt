@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.12)
+project(ADD)
+
+add_subdirectory(src)
+add_subdirectory(lib)
