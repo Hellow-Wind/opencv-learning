@@ -1,7 +1,0 @@
-[
-{
-  "directory": "/home/ka2e/OpenCV/build/src",
-  "command": "/usr/bin/g++  -isystem /usr/include/opencv4 -g -o CMakeFiles/main.dir/main.cpp.o -c /home/ka2e/OpenCV/learn1/src/main.cpp",
-  "file": "/home/ka2e/OpenCV/learn1/src/main.cpp"
-}
-]
