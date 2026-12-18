@@ -30,7 +30,7 @@ int main(){
     fs["D"] >> D;
 
     //定义物体坐标
-    const float half = 0.07f/2.0f;
+    const float half = 0.1f/2.0f;
     std::vector<cv::Point3f> objPts = {
         {-half,  half, 0}, // 左上
         { half,  half, 0}, // 右上
@@ -49,8 +49,8 @@ int main(){
     kf.measurementMatrix = (cv::Mat_<float>(2,4) <<
         1,0,0,0,
         0,1,0,0);
-    kf.processNoiseCov     = cv::Mat::eye(4,4,CV_32F) * 1e-2f;
-    kf.measurementNoiseCov = cv::Mat::eye(2,2,CV_32F) * 1e-1f;
+    kf.processNoiseCov     = cv::Mat::eye(4,4,CV_32F) * 1e-1f;//q预测
+    kf.measurementNoiseCov = cv::Mat::eye(2,2,CV_32F) * 1e-1f;//r抖动
     kf.errorCovPost        = cv::Mat::eye(4,4,CV_32F);
     // =====================================
 
